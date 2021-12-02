@@ -10,6 +10,6 @@ include Sys
 p Uptime.uptime
 p Uptime.boot_time
 ```
-You can also get information in seconds, minutes, hours or days. It works on Unix and MS Windows.
+You can also get information in seconds, minutes, hours or days. It works on Unixy systems and MS Windows.
 
 That's about the sum of it.
